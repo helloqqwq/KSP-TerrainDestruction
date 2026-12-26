@@ -1,0 +1,15 @@
+<Project>
+  <Import Project="$(MSBuildThisFileDirectory)ksp-hot-dev.local.props" Condition="Exists('$(MSBuildThisFileDirectory)ksp-hot-dev.local.props')" />
+  <PropertyGroup>
+    <KspDir Condition="'$(KspDir)' == '' and '$(KSP_DIR)' != ''">$(KSP_DIR)</KspDir>
+    <KspDir Condition="'$(KspDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Kerbal Space Program</KspDir>
+    <LangVersion>7.3</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <Deterministic>true</Deterministic>
+    <DebugType>full</DebugType>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+    <SuppressTfmSupportBuildWarnings>true</SuppressTfmSupportBuildWarnings>
+    <TargetFramework>net472</TargetFramework>
+    <KspManagedDir>$(KspDir)\KSP_x64_Data\Managed</KspManagedDir>
+  </PropertyGroup>
+</Project>

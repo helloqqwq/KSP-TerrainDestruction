@@ -1,0 +1,51 @@
+{
+  "name": "stab_cfl05",
+  "dx": 0.03,
+  "domain_x": 3.0,
+  "domain_z": 3.0,
+  "ground_height": 0.9,
+  "headroom": 0.5,
+  "particles_per_cell": 1,
+  "floor_cells": 2,
+  "wall_cells": 2,
+  "cfl": 0.05,
+  "settle_time": 0.002,
+  "impact_time": 0.03,
+  "settle_damping": 0.99,
+  "gravity": 9.81,
+  "dt_impact": 0.0,
+  "dt_settle": 0.0,
+  "output_every": 1000,
+  "seed": 1234,
+  "material": {
+    "density": 1600.0,
+    "young_modulus": 20000000.0,
+    "poisson_ratio": 0.3,
+    "friction_angle_deg": 32.0,
+    "dilation_angle_deg": 5.0,
+    "cohesion": 2000.0,
+    "dp_type": "Circumscribed"
+  },
+  "impactor": {
+    "shape": "ellipsoid",
+    "extents": [
+      0.12,
+      0.12,
+      0.12
+    ],
+    "mass": 10.0,
+    "speed": 300.0,
+    "angle_deg": 0.0,
+    "azimuth_deg": 0.0,
+    "orientation_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "spin_rad_s": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

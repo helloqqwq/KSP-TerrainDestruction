@@ -1,0 +1,27 @@
+# 构建产物
+**/obj/
+**/bin/
+/artifacts/
+/hot/
+/dist/
+/build-counter.txt
+
+# 本地配置（包含个人 KSP 安装路径）
+ksp-hot-dev.local.props
+
+# Python
+__pycache__/
+*.pyc
+physics/results/
+
+# 网页原型本地测试输出
+web/crater-preview/.test/
+
+# IDE / 系统
+.vs/
+.idea/
+*.user
+*.suo
+*.swp
+Thumbs.db
+.DS_Store

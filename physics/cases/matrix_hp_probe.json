@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {"label": "baseline_m10_v300_a0", "overrides": {}},
+    {"label": "m5_v300_a0", "overrides": {"impactor.mass": 5.0}},
+    {"label": "m20_v300_a0", "overrides": {"impactor.mass": 20.0}},
+    {"label": "m10_v200_a0", "overrides": {"impactor.speed": 200.0}},
+    {"label": "m10_v300_a30", "overrides": {"impactor.angle_deg": 30.0}},
+    {"label": "m10_v300_a45", "overrides": {"impactor.angle_deg": 45.0}},
+    {"label": "flat_m10_v300_a0", "overrides": {"impactor.extents": [0.16, 0.06, 0.16]}},
+    {"label": "box_m10_v300_a0", "overrides": {"impactor.shape": "box", "impactor.extents": [0.10, 0.10, 0.10]}}
+  ]
+}

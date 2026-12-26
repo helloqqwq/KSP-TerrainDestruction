@@ -1,0 +1,42 @@
+KspHotDev cinematic asteroid impact
+frames=300
+fps=30
+resolution=1280x720
+durationSeconds=10
+impactTime=4.2
+videoDurationSeconds=10
+body=Kerbin
+groundElevationMeters=463.982
+sunElevationDeg=24.945
+asteroidRadiusMeters=20
+asteroidDensityKgM3=3000
+asteroidMassKg=100530964.915
+asteroidVisualSpeedMS=10000
+yieldKt=1201.374
+impactElevationDeg=5
+impactHeadingDeg=17.855
+trajectoryRunMeters=6000
+trajectoryStartHeightMeters=522.934
+craterRadiusMeters=420.463
+craterDepthMeters=276.549
+craterRimHeightMeters=80.729
+obliqueUpLengthMeters=302.733
+obliqueDownLengthMeters=1471.621
+obliqueLateralRadiusMeters=370.008
+obliqueOuterRadiusMeters=3237.566
+obliqueDepthMeters=189.208
+obliqueRimHeightMeters=25.228
+trenchCenterOffsetMeters=584.444
+craterFormationAnimationSeconds=1.5
+craterFormationCurve=scale(t)=1-(1-t/T)^2.2
+craterAnimationQuads=10
+craterAnimationVertices=978
+craterAnimationAvgMeshUpdateMs=0.48
+cameraPitchDeg=-5
+cameraDistanceMeters=2400
+cameraYawOffsetDeg=-22
+cameraLineOfSightMinClearanceMeters=20.698
+cameraAdjustedForTerrain=False
+cameraClearanceMeters=178.349
+impactReport=id=7 source=asteroid.impact yieldKt=1201.3738637054657 weapon=asteroid radius=420.46310289439884 depth=189.20839630247949 lat=8.5000005469800577 lon=-79.000001927434539 before=600463.981896026 after=600274.77349972364 damage=[buildings=0/173 intactAfter=0 vessels=0 partsExploded=0 radius=3238 killRadius=1781] rebuild=scheduled
+note=Physical game time frozen at Time.timeScale=0 during capture; asteroid trajectory is a deterministic scripted slow-motion visual driven by the kinetic-energy impact yield.

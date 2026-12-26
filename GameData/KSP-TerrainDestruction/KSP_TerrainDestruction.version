@@ -1,0 +1,15 @@
+{
+  "NAME": "KSP-TerrainDestruction",
+  "URL": "https://github.com/helloqqwq/KSP-TerrainDestruction",
+  "DOWNLOAD": "https://github.com/helloqqwq/KSP-TerrainDestruction/releases",
+  "VERSION": {
+    "MAJOR": 1,
+    "MINOR": 0,
+    "PATCH": 0
+  },
+  "KSP_VERSION": {
+    "MAJOR": 1,
+    "MINOR": 12,
+    "PATCH": 5
+  }
+}

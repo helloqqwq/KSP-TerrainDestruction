@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- 改成你自己的 KSP 1.12.5 x64 安装目录（需包含 KSP_x64.exe 和 GameData/000_Harmony） -->
+    <KspDir>C:\Program Files (x86)\Steam\steamapps\common\Kerbal Space Program</KspDir>
+  </PropertyGroup>
+</Project>
